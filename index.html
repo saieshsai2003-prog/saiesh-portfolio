@@ -84,21 +84,139 @@
       <p class="small-note">Please keep this list limited to technologies you can confidently discuss in an interview.</p>
     </section>
 
-    <section class="section section-muted" id="projects">
-      <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">03 / SELECTED WORK</span><h2>Projects I'm <span class="gradient-text">exploring.</span></h2><p class="section-intro">A selection of academic and development work. Project status is stated transparently.</p></div>
-        <div class="project-grid">
-          <article class="project-card project-featured reveal">
-            <div class="project-art vehicle-art"><div class="art-label">COMPUTER VISION / CNN</div><div class="scan-lines"></div><div class="car-outline">◈</div><div class="scan-caption">IMAGE COMPARISON SYSTEM</div></div>
-            <div class="project-content"><div class="project-meta"><span>ACADEMIC PROJECT</span><span class="project-status">DOCUMENTED CONCEPT</span></div><h3>Vehicle Scan</h3><p>A proposed vehicle-modification detection system that compares a vehicle’s current image with its original stock image. The documented concept uses CNNs and image-processing techniques to help identify possible alterations and support MVD inspections.</p><div class="project-tags"><span>Python / Django (proposed)</span><span>MySQL</span><span>CNN</span><span>Image Processing</span></div><div class="project-links"><a href="Vehicle-Scan.pdf" target="_blank" rel="noreferrer">View project abstract ↗</a></div></div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-art portal-art"><div class="art-label">WEB APPLICATION / VEHICLE VERIFICATION</div><div class="portal-window"><span></span><span></span><span></span><div class="portal-map">⌖</div></div></div>
-            <div class="project-content"><div class="project-meta"><span>ACADEMIC PROJECT</span><span class="project-status">ABSTRACT AVAILABLE</span></div><h3>Stolen Vehicle Reporting and Verification Portal</h3><p>A web-based portal designed to centralize stolen-vehicle reporting and verification. Vehicle owners can register vehicles, submit theft reports with supporting details and images, and track report status. Prospective buyers or authorized users can check a vehicle using its registration, engine, or chassis number. Administrators review reports, manage users, and update case records.</p><div class="project-tags"><span>Django</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQLite / MySQL</span></div><p class="project-disclaimer">The Django source code is available on GitHub. The original database is not included, and the application has not been re-tested or deployed with a restored database.</p><div class="project-links"><a href="https://github.com/saieshsai2003-prog/stolen-vehicle-reporting-portal-repository" target="_blank" rel="noreferrer">View source code on GitHub ↗</a><a href="Stolen-Vehicle-Portal.pdf" target="_blank" rel="noreferrer">View project abstract ↗</a></div></div>
-          </article>
+
+<section class="section section-muted" id="projects">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-kicker">03 / SELECTED WORK</span>
+      <h2>Projects I've <span class="gradient-text">built.</span></h2>
+      <p class="section-intro">
+        A selection of academic and personal development projects.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- Vehicle Scan -->
+      <article class="project-card project-featured reveal">
+        <div class="project-art vehicle-art">
+          <div class="art-label">COMPUTER VISION / CNN</div>
+          <div class="scan-lines"></div>
+          <div class="car-outline">◈</div>
+          <div class="scan-caption">IMAGE COMPARISON SYSTEM</div>
         </div>
-      </div>
-    </section>
+        <div class="project-content">
+          <div class="project-meta">
+            <span>ACADEMIC PROJECT</span>
+            <span class="project-status">DOCUMENTED CONCEPT</span>
+          </div>
+          <h3>Vehicle Scan</h3>
+          <p>
+            A proposed vehicle modification detection system that compares
+            a vehicle's current image with its original stock image.
+            The concept uses CNNs and image processing to identify possible
+            unauthorized modifications and support MVD inspections.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>CNN</span>
+            <span>Image Processing</span>
+          </div>
+          <div class="project-links">
+            <a href="Vehicle-Scan.pdf" target="_blank" rel="noreferrer">
+              View project abstract ↗
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Stolen Vehicle Portal -->
+      <article class="project-card reveal">
+        <div class="project-art portal-art">
+          <div class="art-label">DJANGO / WEB APPLICATION</div>
+          <div class="portal-window">
+            <span></span><span></span><span></span>
+            <div class="portal-map">⌖</div>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-meta">
+            <span>ACADEMIC PROJECT</span>
+            <span class="project-status">SOURCE AVAILABLE</span>
+          </div>
+          <h3>Stolen Vehicle Reporting &amp; Verification Portal</h3>
+          <p>
+            A Django-based web application that helps users report stolen
+            vehicles and supports vehicle verification. It provides separate
+            workflows for users, officers and administrators, including
+            vehicle and theft report management.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>Django</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/saieshsai2003-prog/stolen-vehicle-reporting-portal"
+               target="_blank" rel="noreferrer">
+              View source code on GitHub ↗
+            </a>
+            <a href="Stolen-Vehicle-Portal.pdf" target="_blank" rel="noreferrer">
+              View project abstract ↗
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Warranty Reminder System -->
+      <article class="project-card reveal">
+        <div class="project-art warranty-art">
+          <div class="art-label">DJANGO / AUTOMATED REMINDERS</div>
+          <div class="portal-window">
+            <span></span><span></span><span></span>
+            <div class="portal-map">✓</div>
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-meta">
+            <span>PERSONAL PROJECT</span>
+            <span class="project-status">SOURCE AVAILABLE</span>
+          </div>
+          <h3>Warranty Reminder System</h3>
+          <p>
+            A Django-based application that helps users manage purchased
+            products, track warranty expiry dates and securely store invoices
+            and warranty cards. It sends automated email and in-app reminders
+            30, 7 and 1 day before warranty expiration.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>Django</span>
+            <span>MySQL</span>
+            <span>Bootstrap</span>
+            <span>JavaScript</span>
+            <span>SMTP</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/saieshsai2003-prog/warranty-reminder-system"
+               target="_blank" rel="noreferrer">
+              View source code on GitHub ↗
+            </a>
+            <a href="projects/Warranty_Reminder_System_Abstract.pdf"
+               target="_blank" rel="noreferrer">
+              View Project Abstract ↗
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
 
     <section class="section container" id="education">
       <div class="section-heading reveal"><span class="section-kicker">04 / EDUCATION</span><h2>Learning is a <span class="gradient-text">journey.</span></h2></div>
